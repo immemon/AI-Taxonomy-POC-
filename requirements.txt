@@ -1,0 +1,15 @@
+# Python Dependencies
+pandas
+openpyxl
+pymupdf
+Pillow
+opencv-python
+extract-msg
+python-dotenv
+litellm
+openai
+
+# System Dependencies
+# - LibreOffice (soffice): Required for converting Office documents to PDF
+#   Install from: https://www.libreoffice.org/download/
+#   Path: C:\Program Files\LibreOffice\program\soffice.exe
